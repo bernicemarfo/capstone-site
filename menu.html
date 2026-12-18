@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Menu and prices at Fa Steeze bi Kitchen.">
+  <title>Menu | Fa Steeze bi Kitchen</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="index.html">Fa Steeze bi <span>Kitchen</span></a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" aria-current="page">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li>
+          <button class="theme-toggle" type="button" aria-pressed="false">🌙 Dark</button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-intro">
+      <h1>Our menu</h1>
+      <p>Prices are per plate. Ask about family-size portions.</p>
+    </section>
+
+    <section aria-labelledby="filter-heading">
+      <h2 id="filter-heading" class="visually-hidden">Filter the menu</h2>
+      <div class="filters" role="group" aria-label="Filter by category">
+        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" type="button" data-filter="local" aria-pressed="false">Local dishes</button>
+        <button class="filter-btn" type="button" data-filter="rice" aria-pressed="false">Rice dishes</button>
+        <button class="filter-btn" type="button" data-filter="grills" aria-pressed="false">Grills &amp; snacks</button>
+        <button class="filter-btn" type="button" data-filter="drinks" aria-pressed="false">Drinks</button>
+      </div>
+      <p class="filter-count" id="filter-count" aria-live="polite"></p>
+
+      <div class="menu-grid">
+        <article class="menu-item" data-category="local">
+          <img src="images/kenkey-fried-fish.jpg" alt="Kenkey balls in corn husk served with fried fish, red pepper, black shito and sliced onions" loading="lazy">
+          <div class="menu-body">
+            <h3>Kenkey &amp; Fried Fish</h3>
+            <p>Ga kenkey with fried fish, fresh pepper, shito and onions.</p>
+            <p class="price">GH₵ 40</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="local">
+          <img src="images/banku-okro-stew.jpg" alt="Banku in green okro stew with red pepper sauce, cow skin and a boiled egg" loading="lazy">
+          <div class="menu-body">
+            <h3>Banku &amp; Okro Stew</h3>
+            <p>Soft banku with green okro stew, meat, wele and egg.</p>
+            <p class="price">GH₵ 55</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="local">
+          <img src="images/fufu-light-soup.jpg" alt="Fufu in light soup with goat meat, garden eggs and okro" loading="lazy">
+          <div class="menu-body">
+            <h3>Fufu &amp; Light Soup</h3>
+            <p>Pounded fufu in spicy goat light soup with garden eggs.</p>
+            <p class="price">GH₵ 65</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="local">
+          <img src="images/waakye.jpg" alt="Waakye on a banana leaf with spaghetti, gari, wele, a boiled egg, fried plantain, salad and stew" loading="lazy">
+          <div class="menu-body">
+            <h3>Waakye Special</h3>
+            <p>Rice and beans with spaghetti, gari, wele, egg, plantain and salad.</p>
+            <p class="price">GH₵ 50</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="local">
+          <img src="images/red-red.jpg" alt="Bowl of red red beans with fried plantain, gari, a boiled egg and sliced avocado" loading="lazy">
+          <div class="menu-body">
+            <h3>Red Red</h3>
+            <p>Beans stew in palm oil with fried plantain, gari, egg and avocado.</p>
+            <p class="price">GH₵ 40</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="local">
+          <img src="images/ampesi-kontomire.jpg" alt="Boiled yam and plantain with kontomire stew, a boiled egg and avocado slices" loading="lazy">
+          <div class="menu-body">
+            <h3>Ampesi &amp; Kontomire</h3>
+            <p>Boiled yam and plantain with kontomire stew, egg and avocado.</p>
+            <p class="price">GH₵ 45</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="local">
+          <img src="images/gari-foto.jpg" alt="Bowl of yellow gari foto topped with boiled eggs, groundnuts, spring onions and avocado" loading="lazy">
+          <div class="menu-body">
+            <h3>Gari Foto</h3>
+            <p>Gari cooked in tomato and egg sauce, topped with groundnuts.</p>
+            <p class="price">GH₵ 30</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="rice">
+          <img src="images/fried-rice-chicken.jpg" alt="Plate of vegetable fried rice with two pieces of fried chicken and coleslaw" loading="lazy">
+          <div class="menu-body">
+            <h3>Fried Rice &amp; Chicken</h3>
+            <p>Vegetable fried rice with fried chicken and coleslaw.</p>
+            <p class="price">GH₵ 60</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="rice">
+          <img src="images/plain-rice-stew.jpg" alt="White rice topped with red beef stew and slices of fried plantain" loading="lazy">
+          <div class="menu-body">
+            <h3>Plain Rice &amp; Stew</h3>
+            <p>White rice with beef tomato stew and fried plantain.</p>
+            <p class="price">GH₵ 50</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="grills">
+          <img src="images/chicken-shawarma.jpg" alt="Chicken shawarma wrap with lettuce, tomato and creamy sauce" loading="lazy">
+          <div class="menu-body">
+            <h3>Chicken Shawarma</h3>
+            <p>Grilled chicken wrap with salad and creamy sauce.</p>
+            <p class="price">GH₵ 45</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="grills">
+          <img src="images/chicken-kebab.jpg" alt="Five spicy grilled chicken kebab skewers with tomato, onion and cucumber" loading="lazy">
+          <div class="menu-body">
+            <h3>Chicken Kebab</h3>
+            <p>Spicy grilled chicken skewers with tomato, onion and cucumber.</p>
+            <p class="price">GH₵ 35</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="grills">
+          <img src="images/pizza.jpg" alt="Sliced pepperoni pizza with black olives, red onions and basil leaves" loading="lazy">
+          <div class="menu-body">
+            <h3>Pepperoni Pizza</h3>
+            <p>Large pizza with pepperoni, olives, onions and basil.</p>
+            <p class="price">GH₵ 120</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="grills">
+          <img src="images/spicy-gizzard.jpg" alt="Cast iron pan of spicy chicken gizzard in tomato and onion sauce" loading="lazy">
+          <div class="menu-body">
+            <h3>Spicy Gizzard</h3>
+            <p>Chicken gizzard fried in pepper, tomato and onion sauce.</p>
+            <p class="price">GH₵ 40</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="grills">
+          <img src="images/sausages.jpg" alt="Four glazed grilled sausages on a plate" loading="lazy">
+          <div class="menu-body">
+            <h3>Grilled Sausages</h3>
+            <p>Four juicy grilled sausages. Great with fried rice.</p>
+            <p class="price">GH₵ 30</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="grills">
+          <img src="images/kelewele.jpg" alt="Plate of spicy fried plantain cubes, kelewele, with roasted groundnuts" loading="lazy">
+          <div class="menu-body">
+            <h3>Kelewele</h3>
+            <p>Spicy fried ripe plantain with roasted groundnuts.</p>
+            <p class="price">GH₵ 25</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="drinks">
+          <img src="images/coca-cola.jpg" alt="Glass bottle of Coca-Cola beside a glass of cola with ice" loading="lazy">
+          <div class="menu-body">
+            <h3>Coca-Cola</h3>
+            <p>Chilled glass bottle, served with ice.</p>
+            <p class="price">GH₵ 10</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="drinks">
+          <img src="images/fanta.jpg" alt="Can of Fanta Orange" loading="lazy">
+          <div class="menu-body">
+            <h3>Fanta Orange</h3>
+            <p>Chilled 330 ml can.</p>
+            <p class="price">GH₵ 10</p>
+          </div>
+        </article>
+        <article class="menu-item" data-category="drinks">
+          <img src="images/sprite.jpg" alt="Can of Sprite surrounded by bubbles" loading="lazy">
+          <div class="menu-body">
+            <h3>Sprite</h3>
+            <p>Chilled 330 ml can.</p>
+            <p class="price">GH₵ 10</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Fa Steeze bi Kitchen · Aputuogya, Kumasi · <a href="tel:+233528765438">0528765438</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

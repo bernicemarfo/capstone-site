@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fa Steeze bi Kitchen – home-style Ghanaian food in Kumasi.">
+  <title>Home | Fa Steeze bi Kitchen</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="index.html">Fa Steeze bi <span>Kitchen</span></a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li>
+          <button class="theme-toggle" type="button" aria-pressed="false">🌙 Dark</button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Home-style Ghanaian food, made fresh every day</h1>
+        <p>From waakye and fufu to spicy kelewele, Fa Steeze bi Kitchen has been feeding the neighbourhood since 2012. Eat in, take away, or order for your next event.</p>
+        <div class="hero-actions">
+          <a class="btn" href="menu.html">See the menu</a>
+          <a class="btn btn-outline" href="contact.html">Place an order</a>
+        </div>
+      </div>
+      <img class="hero-img" src="images/waakye.jpg" alt="Waakye served on a banana leaf with spaghetti, egg, fried plantain and salad">
+    </section>
+
+    <section class="features" aria-labelledby="why-heading">
+      <h2 id="why-heading">Why people keep coming back</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Fresh daily</h3>
+          <p>Everything is cooked the same morning with ingredients from the local market.</p>
+        </article>
+        <article class="card">
+          <h3>Fair prices</h3>
+          <p>Generous portions that won't empty your pocket. Student meals from GH₵ 25.</p>
+        </article>
+        <article class="card">
+          <h3>Event catering</h3>
+          <p>Birthdays, church programmes, office lunches. We cook for 10 to 200 people.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="popular" aria-labelledby="popular-heading">
+      <h2 id="popular-heading">Customer favourites</h2>
+      <div class="popular-grid">
+        <figure>
+          <img src="images/fried-rice-chicken.jpg" alt="Vegetable fried rice with fried chicken and coleslaw" loading="lazy">
+          <figcaption>Fried Rice &amp; Chicken</figcaption>
+        </figure>
+        <figure>
+          <img src="images/fufu-light-soup.jpg" alt="Fufu in light soup with goat meat and garden eggs" loading="lazy">
+          <figcaption>Fufu &amp; Light Soup</figcaption>
+        </figure>
+        <figure>
+          <img src="images/kelewele.jpg" alt="Spicy fried plantain cubes with groundnuts" loading="lazy">
+          <figcaption>Kelewele</figcaption>
+        </figure>
+        <figure>
+          <img src="images/red-red.jpg" alt="Red red beans with fried plantain, gari, egg and avocado" loading="lazy">
+          <figcaption>Red Red</figcaption>
+        </figure>
+      </div>
+      <p><a class="btn" href="menu.html">View the full menu</a></p>
+    </section>
+
+    <section class="hours" aria-labelledby="hours-heading">
+      <h2 id="hours-heading">Opening hours</h2>
+      <table>
+        <caption class="visually-hidden">Weekly opening hours</caption>
+        <thead>
+          <tr><th scope="col">Day</th><th scope="col">Hours</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Monday – Friday</td><td>7:00 AM – 8:00 PM</td></tr>
+          <tr><td>Saturday</td><td>8:00 AM – 9:00 PM</td></tr>
+          <tr><td>Sunday</td><td>After church: 1:00 PM – 7:00 PM</td></tr>
+        </tbody>
+      </table>
+      <p class="status" id="open-status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Fa Steeze bi Kitchen · Aputuogya, Kumasi · <a href="tel:+233528765438">0528765438</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
