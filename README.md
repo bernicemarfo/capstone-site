@@ -2,7 +2,7 @@
 
 A small website for a local food shop in Aputuogya, Kumasi. Visitors can see the menu, filter it, check if the shop is open and send a message or catering request.
 
-**Live site:** https://ornate-kringle-bbeb60.netlify.app
+**Live site:** https://bernicemarfo.github.io/capstone-site/
 
 ## Pages
 - `index.html` – Home: intro, features, opening hours, live open/closed status
