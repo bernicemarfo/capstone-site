@@ -25,4 +25,4 @@ A small website for a local food shop in Aputuogya, Kumasi. Visitors can see the
 Open `index.html` in a browser. No build step needed.
 
 ## Image credits
-Food photos are used for this student project only. Credit their original photographers here if your course requires it.
+Food photos are sample images sourced online and used for educational purposes only. Fufu & Light Soup photo: mis pascaline. Chicken Kebab photo: Akosuah's Tasty Recipe.
